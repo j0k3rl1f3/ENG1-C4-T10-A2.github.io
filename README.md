@@ -30,10 +30,10 @@ This website provides access to the team's Assessment 2 deliverables, supporting
 
 
 ### 5. Updated Risk Assessment and Mitigation
-- [Risk Assessment Report — Risk1.pdf](documents/Risk2.pdf)
+- [Risk Assessment Report — Risk2.pdf](documents/Risk2.pdf)
 
 ### 6. Implementation
-- [Implementation Report — Impl1.pdf](documents/Impl2.pdf)
+- [Implementation Report — Impl2.pdf](documents/Impl2.pdf)
 - [Download Executable JAR](downloads/GooseGame-1.0.0.jar)
 - [Source Code Repository](https://github.com/j0k3rl1f3/ENG1-C4-T10)
 
@@ -44,6 +44,6 @@ This website provides access to the team's Assessment 2 deliverables, supporting
 **Project:** Goose Patrol
 **Module:** Engineering 1 (ENG1)
 **Team:** C4-T10
-**Assessment:** Group Assessment 1
+**Assessment:** Group Assessment 2
 
 ---
