@@ -35,7 +35,7 @@ This website provides access to the team's Assessment 2 deliverables, supporting
 ### 6. Implementation
 - [Implementation Report — Impl2.pdf](documents/Impl2.pdf)
 - [Download Executable JAR](downloads/GooseGame-1.0.0.jar)
-- [Source Code Repository]((https://github.com/realxovox/ENG1Team10_GooseGame.git))
+- [Source Code Repository](https://github.com/realxovox/ENG1Team10_GooseGame.git)
 
 ---
 
